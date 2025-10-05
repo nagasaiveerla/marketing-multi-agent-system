@@ -1,0 +1,6 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mma-system
+
+Commit 24: deployment/kubernetes: add deployment.yaml & service.yaml
