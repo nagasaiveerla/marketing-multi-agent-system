@@ -1,0 +1,5 @@
+openapi: "3.0.0"
+info:
+  title: MMA API
+
+Commit 26: docs: add api-specification.yaml (OpenAPI minimal)
